@@ -39,5 +39,5 @@ Built with Go + Gin + GORM + PostgreSQL.
 
 ### 1) Clone repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sakshijain-josh/smart-resource-alloc.git
 cd smart-resource-alloc
